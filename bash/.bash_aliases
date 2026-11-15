@@ -93,6 +93,17 @@ else
     PS1+='\n\$ '
 fi
 
+hideuser() {
+    [[ -n "$_ORIG_PS1" ]] && return
+    _ORIG_PS1="$PS1"
+
+    # workdir, exit code
+    PS1='\[\033[01;34m\]\w\[\033[00m\] [$?] $ '
+}
+showuser() {
+    [[ -n "$_ORIG_PS1" ]] && PS1="$_ORIG_PS1" && unset _ORIG_PS1
+}
+
 BATCAT_OPTION=' --theme base16'
 if type batcat > /dev/null 2>&1; then
     alias bat="batcat $BATCAT_OPTION"
