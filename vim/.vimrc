@@ -25,6 +25,7 @@ command Bt :bo term
 command Ht :vert term
 
 " plugins
+" see: https://github.com/junegunn/vim-plug/blob/master/README.md#installation
 call plug#begin()
 
 Plug 'tpope/vim-sensible'
