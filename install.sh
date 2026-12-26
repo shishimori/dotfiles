@@ -3,6 +3,8 @@
 LINK_FILES=(
     ./bash/.bash_aliases
     ./vim/.vimrc
+    ./tmux/.tmux.conf
+    ./markdownlint/.markdownlint.jsonc
 )
 
 for f in "${LINK_FILES[@]}"
